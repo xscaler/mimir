@@ -87,7 +87,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: ghcr.io/xscaler/mimir:3.2.3-xs.0
+          image: ghcr.io/xscaler/mimir:3.2.7-xs.0
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
@@ -226,7 +226,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: ghcr.io/xscaler/mimir:3.2.3-xs.0
+          image: ghcr.io/xscaler/mimir:3.2.7-xs.0
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
@@ -365,7 +365,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: ghcr.io/xscaler/mimir:3.2.3-xs.0
+          image: ghcr.io/xscaler/mimir:3.2.7-xs.0
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
