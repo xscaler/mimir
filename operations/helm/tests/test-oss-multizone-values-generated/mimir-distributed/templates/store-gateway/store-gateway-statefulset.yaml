@@ -102,7 +102,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: ghcr.io/xscaler/mimir:3.2.3-xs.0
+          image: ghcr.io/xscaler/mimir:3.2.7-xs.0
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
@@ -168,7 +168,6 @@ metadata:
     zone: zone-b
   annotations:
     rollout-max-unavailable: "50"
-    grafana.com/rollout-downscale-leader: test-oss-multizone-values-mimir-store-gateway-zone-a
   namespace: "citestns"
 spec:
   podManagementPolicy: OrderedReady
@@ -256,7 +255,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: ghcr.io/xscaler/mimir:3.2.3-xs.0
+          image: ghcr.io/xscaler/mimir:3.2.7-xs.0
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
@@ -322,7 +321,6 @@ metadata:
     zone: zone-c
   annotations:
     rollout-max-unavailable: "50"
-    grafana.com/rollout-downscale-leader: test-oss-multizone-values-mimir-store-gateway-zone-b
   namespace: "citestns"
 spec:
   podManagementPolicy: OrderedReady
@@ -410,7 +408,7 @@ spec:
           emptyDir: {}
       containers:
         - name: store-gateway
-          image: ghcr.io/xscaler/mimir:3.2.3-xs.0
+          image: ghcr.io/xscaler/mimir:3.2.7-xs.0
           imagePullPolicy: IfNotPresent
           args:
             - "-target=store-gateway"
